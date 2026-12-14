@@ -134,7 +134,7 @@ idf.py -p /dev/ttyUSB0 flash monitor
 
 ### First-time Configuration
 
-1. **Connect to AP Mode**: On first boot, the device creates WiFi network **MiBeeCam** (password: `mibeecam2026`)
+1. **Connect to AP Mode**: On first boot, the device creates WiFi network **MiBeeCam** (password: `mibeecam2026`) — change this default before deploying beyond a trusted LAN
 2. **Access Web Interface**: Open `http://192.168.4.1` in your browser
 3. **Configure WiFi**: Enter your WiFi SSID and password in the settings page
 4. **Apply Changes**: Save configuration — device reboots and connects in STA mode
