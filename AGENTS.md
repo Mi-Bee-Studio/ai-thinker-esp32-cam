@@ -552,7 +552,7 @@ PIT-037 修复后弱链 OTA 实测两轮全通，断链 56 竞态=镜像已写�
   ~/espressif/esp-idf-v6.0.1/export.sh`（**不再是** eim activate 脚本）。
   串口权限=dialout 组（已加）；CH340 开口即复位在 Debian 复现（bootlog.py
   实测 rst:0x1）。**push 仍被挡**：本机 SSH 公钥未注册到 GitHub（用户侧动作）。
-- **基线数据**（部署前后对比探针在 `~/Projects/esp-cam/probe/ai-netopt-20260913/`）：
+- **基线数据**（部署前后对比探针原在 `~/Projects/esp-cam/probe/ai-netopt-20260913/`，2026-12-31 随项目临时物清理删除）：
   板位双网皆弱（<家庭SSID-2> -73~-80 漂移 / 主网 -80~-82）；/api/status RTT 60 样本
   avg ~1.9s max 6s；:81 流活但弱窗吞吐 ~2KB/s（一帧 SVGA 都传不完）——**物理层
   （板位/PCB 天线）仍是网络体验的决定性瓶颈**，固件侧（AMPDU 关+择优+护栏+
